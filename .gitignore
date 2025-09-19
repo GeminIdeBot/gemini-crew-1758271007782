@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+Vagrantfile
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.bak
+*.orig
+.DS_Store
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Python test artifacts
+.pytest_cache/
+.coverage
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# OS generated files
+thumbs.db
+
+# Other temporary files
+*~
+*.tmp
